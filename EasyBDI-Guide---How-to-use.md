@@ -7,3 +7,6 @@ The first time EasyBDI is executed, it is necessary to select the Trino director
 Select the "Create New Project". This will show a prompt to name the new project. After this, a new screen is shown. This is the first of 4 screens that act as a wizard for the entire configuration process
 
 # Adding Data Sources
+
+
+[[/easybdi_prints/config_datasource.png|frame|alt=EasyBDI Project Configuration - Adding data sources]]
