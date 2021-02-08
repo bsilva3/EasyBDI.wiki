@@ -35,3 +35,11 @@ COMPLETAR...(criar colunas)?
 ## Other validations
 
 The data type of the columns in the global schema can be changed if necessary. To do this, select a column, right-click, select the "Change data type" option and select the appropriate data type. It is the user's responsibility to change into a data type suitable for the data present in the column.
+
+....
+
+# Star Schema Creation
+Last step is to create a star schema by selecting the tables from the global schema that are dimensions and facts, as well as the measures in the facts table. Numeric attributes that are not foreign keys of the selected facts table are shown as possible measures, which can be checked or unchecked to mark them or not as measures.
+
+[[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/star_schema_creation.png
+|frame|alt=EasyBDI Project Configuration - Global schema Edition]]
