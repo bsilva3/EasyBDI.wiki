@@ -1,6 +1,6 @@
 To begin using EasyBDI, first, make sure Java 8 is installed.
 
-Afterward, install Trino (formerly known as PrestoSQL) using [these installation notes] (https://trino.io/docs/current/installation/deployment.html). Note that a 64-bit Linux OS is required for Trino.
+Afterward, install Trino (formerly known as PrestoSQL) using [these installation notes](https://trino.io/docs/current/installation/deployment.html). Note that a 64-bit Linux OS is required for Trino.
 
 We recommend Trino version 330, as it was the last version we tested with, however, feel free to try later versions, but beware that support with recent versions may not be guaranteed and errors may occur if Trino suffers any significant changes.
 
