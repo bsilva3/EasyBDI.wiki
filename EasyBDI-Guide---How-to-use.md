@@ -9,5 +9,20 @@ Select the "Create New Project". This will show a prompt to name the new project
 # Adding Data Sources
 
 Data sources can be added by selecting their model, URL, and credentials if needed. \
-Note that, in some data sources where a database needs to be specified in the URL (such as PostgreSQL), the name field will be hidden and the user only needs to insert the URL of the database to access the server.
+Note that, in some data sources where a database needs to be specified in the URL (such as PostgreSQL), the name field will be hidden and the user only needs to insert the URL of the database to access the server.\
+After writing all details, click the "Add Data Source" button, and it will appear on the list.
+
 [[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/config_datasource.png|frame|alt=EasyBDI Project Configuration - Adding data sources]]
+
+ Each data source of the list needs to have a connection test to check if Trino can connect to it. Select a data source and click "Test Selected DS Connection" to do so. The status of this test is presented on the list on the left. Every data source needs to have been successfully connected before proceeding.
+
+# Filtering Elements
+The next screen presents, for each data source, their schemas, and tables (or similar structure depending on the data source, but relational structures are adopted here). It is possible to uncheck certain data sources, schemas or tables and EasyBDI will not consider them for the next step, which is to propose a global schema automatically.
+
+[[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/schema_selector_emp.png|frame|alt=EasyBDI Project Configuration - Filtering Data sources/schemas/tables]]
+
+# Refining the Proposed Global Schema
+EasyBDI's automatically proposed global schema is presented on the left side of the screen shown below, and the local schema is shown on the right. Both are organized by hierarchies.
+
+[[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/global_schema_ui_example.png|frame|alt=EasyBDI Project Configuration - Global schema Edition]]
+
