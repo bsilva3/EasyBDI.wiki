@@ -8,7 +8,7 @@ We recommend Trino version 330, as it was the last version we tested with, howev
 
 ### Preparing Trino to read files
 Trino does not have an official and stable connector for files. [Trino-Flex](https://github.com/ebyhr/trino-flex) is the only connector for files, however, it is not production-ready and jars need to be generated. \
-This repository already supplies these files in the "flex_jars" directory. Simply copy and past these files to the "x/x/x/" in the Trino installation(s)
+This repository already supplies these files in the "flex_jars" directory. Simply copy and past these files to the "plugin\flex" directory (you may need to manually create the "flex directory" in each Trino installations.
 
 ### Running EasyBDI
 
