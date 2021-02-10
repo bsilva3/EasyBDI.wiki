@@ -11,3 +11,17 @@ To create queries, drag columns from the star schema on the left and drop them o
 - 6 - Rows Filter Area. Applies filters to the dropped attributes (which should be present in the rows area)
 - 7 - Columns Filter Area. Applies filters to the dropped attributes (which should be present in the columns area)
 - 8 - Aggregations Filters Area. Only columns from the Aggregate Area can be dragged and dropped here. Adds filters to the aggregations
+- 9 - Results are here presented
+- 10 - Controls to execute the query or clear fields
+
+Elements in the rows, columns, and aggregations area are organized by tables.
+
+Additional operations can be performed on EasyBDI:
+- Ordering - by selecting and right-clicking an attribute in either the rows, columns, or aggregations area, it is possible to sort results in ascending or descending order
+- Add count(*) (only in the aggregations area) by right-clicking any attribute and selecting the "Count(*)" Option
+- Add distinct (only in the aggregations area) by right-clicking an attribute and selecting the "add/remove distinct" option. This "distinct" can be removed by selecting the same option
+- Options to remove an attribute in any area, by selecting an attribute, right-clicking and select "Delete"
+- Options to change to a manual edition mode on either the aggregations area or any filters area. This allows users to write aggregations, or filters, depending on the area using SQL syntax. Attributes must be referenced by their qualified name ("table.column") and SQL commands are not allowed, such as SELECT, FROM, etc... . This allows users to create more complex filters/aggregations that would not be possible with only the graphic interface
+
+# Examples of queries
+Below are some examples of queries that can be executed by EasyBDI
