@@ -36,7 +36,11 @@ COMPLETAR...(criar colunas)?
 
 The data type of the columns in the global schema can be changed if necessary. To do this, select a column, right-click, select the "Change data type" option and select the appropriate data type. It is the user's responsibility to change into a data type suitable for the data present in the column.
 
-....
+[[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/change_datatype.png|frame|alt=EasyBDI Project Configuration - Global schema Edition]]
+
+It is also important to validate key constraints, namely foreign key constraints, as they will be necessary for query generation in order to create joins between the fact and dimensions.
+Primary key constraints can be added or removed in any column by right-clicking and selecting the "add/remove Primary key" option
+Foreign keys can also be added or removed by selecting the "add/remove Foreign Key" option. If adding a foreign key, a window will open, prompting to select the table and the column (which must be a primary key) to be referred. At least one primary key must exist, so it is advised to first validate the primary keys.
 
 ## Star Schema Creation
 The last step is to create a star schema by selecting the tables from the global schema that are dimensions and facts, as well as the measures in the facts table. Numeric attributes that are not foreign keys of the selected facts table are shown as possible measures, which can be checked or unchecked to mark them or not as measures.
