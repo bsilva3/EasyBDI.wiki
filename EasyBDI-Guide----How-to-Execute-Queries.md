@@ -27,8 +27,9 @@ Additional operations can be performed on EasyBDI:
 Below are some examples of queries that can be executed by EasyBDI.
 
 
-[[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/minho/query_minho4.png|frame|alt=EasyBDI - Querying Interface]]
+[[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/minho/query_minho4.png|frame|alt=EasyBDI - Query Example with aggregations and filters]]
 
+The resulting SQL query (which can be seen in the logs of EasyBDI by the user) is the following:
     SELECT SUM(lo.revenue), d.year, p.brand1 
     FROM lineorder lo JOIN date_dim d ON lo.orderdate = d.datekey 
     JOIN part p ON lo.partkey = p.partkey 
