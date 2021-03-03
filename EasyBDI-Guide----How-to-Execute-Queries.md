@@ -18,10 +18,22 @@ Elements in the rows, columns, and aggregations area are organized by tables.
 
 Additional operations can be performed on EasyBDI:
 - Ordering - by selecting and right-clicking an attribute in either the rows, columns, or aggregations area, it is possible to sort results in ascending or descending order
-- Add count(*) (only in the aggregations area) by right-clicking any attribute and selecting the "Count(*)" Option
+- Add count(\*) (only in the aggregations area) by right-clicking any attribute and selecting the "Count(\*)" Option
 - Add distinct (only in the aggregations area) by right-clicking an attribute and selecting the "add/remove distinct" option. This "distinct" can be removed by selecting the same option
 - Options to remove an attribute in any area, by selecting an attribute, right-clicking and select "Delete"
 - Options to change to a manual edition mode on either the aggregations area or any filters area. This allows users to write aggregations, or filters, depending on the area using SQL syntax. Attributes must be referenced by their qualified name ("table.column") and SQL commands are not allowed, such as SELECT, FROM, etc... . This allows users to create more complex filters/aggregations that would not be possible with only the graphic interface
 
 # Examples of queries
-Below are some examples of queries that can be executed by EasyBDI
+Below are some examples of queries that can be executed by EasyBDI.
+
+
+[[https://github.com/bsilva3/EasyBDI/blob/master/easybdi_prints/minho/query_minho4.png|frame|alt=EasyBDI - Querying Interface]]
+
+    SELECT SUM(lo.revenue), d.year, p.brand1 
+    FROM lineorder lo JOIN date_dim d ON lo.orderdate = d.datekey 
+    JOIN part p ON lo.partkey = p.partkey 
+    JOIN supplier s ON lo.suppkey = s.suppkey 
+    WHERE p.category = 'MFGR#12' and s.region = 'AMERICA' 
+    GROUP BY d.year, p.brand1 
+    ORDER BY d.year, p.brand1;
+
