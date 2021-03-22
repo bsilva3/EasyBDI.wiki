@@ -5,7 +5,7 @@ To begin using EasyBDI, first, make sure Java 8 or 11 is installed. EasyBDI was 
 
 To execute the EasyBDI Application, run the "EasyBDI.jar" and specify Trino/Presto directory and a directory to save projects:
 ```
-    "java -jar EasyBDI.jar <path to Presto/Trino> <path to projects directory>
+"java -jar EasyBDI.jar <path to Presto/Trino> <path to projects directory>
 ```
 You must also initialize the Trino Coordinator manually before executing queries using EasyBDI.
 
